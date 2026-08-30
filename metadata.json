@@ -1,0 +1,6 @@
+{
+  "name": "Arya Startup",
+  "description": "Website company profile profesional untuk Arya Startup, menyajikan beranda, tentang kami, profil manajemen, portofolio proyek, testimoni, dan konsultasi solusi teknologi masa depan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
